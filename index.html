@@ -15,9 +15,9 @@
 body{background:#0a0c08;color:#fff;font:18px/1.5 system-ui,-apple-system,Roboto,"Segoe UI",sans-serif;padding-bottom:100px}
 main,footer{width:100%;max-width:480px;margin:0 auto;padding:0 20px}
 .foto{position:relative;max-width:480px;margin:0 auto}
-.foto img{display:block;width:100%;height:250px;object-fit:cover;object-position:50% 30%}
-.foto:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#0a0c08)}
-.marca{position:absolute;z-index:1;top:14px;left:20px;font-weight:800;font-size:19px;text-shadow:0 1px 8px #000}
+.foto img{display:block;width:100%;height:auto}
+.foto:after{content:"";position:absolute;inset:80% 0 0;background:linear-gradient(transparent,#0a0c08)}
+.marca{position:absolute;line-height:1.15;z-index:1;top:14px;left:20px;font-weight:800;font-size:19px;text-shadow:0 1px 8px #000}
 h1{font-size:clamp(36px,11vw,48px);line-height:1.02;letter-spacing:-.03em;font-weight:900;margin:6px 0 12px;text-wrap:balance}
 h1 em{font-style:normal;color:#a6f01c}
 h2{font-size:29px;line-height:1.1;letter-spacing:-.02em;font-weight:900;margin:44px 0 14px;text-wrap:balance}
@@ -48,7 +48,7 @@ footer{padding-top:36px;font-size:14px;color:#a9b39c}footer p+p{margin-top:8px}
 </style>
 </head>
 <body>
-<div class="foto"><p class="marca">Loucos por Cafeína</p><img src="hero.jpg" width="1280" height="960" alt="Cachorro caramelo de olhos arregalados num carrinho cheio de latas"></div>
+<div class="foto"><p class="marca">Loucos por<br>Cafeína</p><img src="hero.jpg" width="1280" height="960" alt="Cachorro caramelo de olhos arregalados num carrinho cheio de latas"></div>
 <main>
   <h1>Para de pagar <em>caro</em> pra ficar acordado!</h1>
   <p class="sub">Energético, café e pré-treino em promoção. Eu garimpo, você só escolhe.</p>
@@ -159,9 +159,10 @@ try {
 if (eu === "1" || eu === "0"){
   const aviso = document.createElement("p");
   aviso.id = "aviso-dono";
-  aviso.style.cssText = "position:fixed;z-index:3;top:0;left:0;right:0;background:#a6f01c;color:#0a0c08;padding:14px 20px;font-weight:700;text-align:center";
+  aviso.style.cssText = "margin:0;background:#a6f01c;color:#0a0c08;padding:14px 20px;font-weight:700;text-align:center";
   aviso.textContent = dono ? "Pronto! Seus cliques não contam mais neste navegador." : eu === "0" ? "Este navegador voltou a contar." : "Não deu para salvar neste navegador.";
-  document.body.append(aviso);
+  document.body.prepend(aviso);
+  setTimeout(() => aviso.remove(), 5000);
 }
 if (CONFIG.analytics || CONFIG.pixel) $("avisocookies").hidden = false;
 function ligarMedicao(){
