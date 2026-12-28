@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loucos por Cafeína | Promoções de energético, café e pré-treino no WhatsApp</title>
+<meta name="description" content="Promoções de energético, café e pré-treino num canal grátis do WhatsApp.">
+<meta property="og:title" content="Loucos por Cafeína">
+<meta property="og:description" content="Promoções de energético, café e pré-treino num canal grátis do WhatsApp.">
+<meta property="og:image" content="https://loucosporcafeina.github.io/hero.jpg">
+<meta property="og:url" content="https://loucosporcafeina.github.io/">
+<meta name="theme-color" content="#0a0c08">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#0a0c08;color:#fff;font:18px/1.5 system-ui,-apple-system,Roboto,"Segoe UI",sans-serif;padding-bottom:100px}
+main,footer{width:100%;max-width:480px;margin:0 auto;padding:0 20px}
+.foto{position:relative;max-width:480px;margin:0 auto}
+.foto img{display:block;width:100%;height:250px;object-fit:cover;object-position:50% 30%}
+.foto:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#0a0c08)}
+.marca{position:absolute;z-index:1;top:14px;left:20px;font-weight:800;font-size:19px;text-shadow:0 1px 8px #000}
+h1{font-size:clamp(36px,11vw,48px);line-height:1.02;letter-spacing:-.03em;font-weight:900;margin:6px 0 12px;text-wrap:balance}
+h1 em{font-style:normal;color:#a6f01c}
+h2{font-size:29px;line-height:1.1;letter-spacing:-.02em;font-weight:900;margin:44px 0 14px;text-wrap:balance}
+.sub{color:#d5dccb;margin-bottom:20px}
+.botao{display:block;background:#25d366;color:#06270f;text-align:center;text-decoration:none;font-weight:900;font-size:clamp(17px,5.2vw,21px);padding:19px 8px;border-radius:12px}
+.botao:active{transform:translateY(2px)}
+a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.nota{text-align:center;font-size:15px;color:#d5dccb;margin-top:10px}
+#erro{background:#fff;color:#8c1015;padding:12px;border-radius:8px;margin-top:12px;font-size:16px}
+.oferta{background:#fff;color:#14180f;border-radius:12px;padding:16px;margin-top:12px}
+.oferta img{width:100%;height:200px;object-fit:contain;margin-bottom:10px}
+.oferta h3{font-size:18px;line-height:1.25}
+.oferta .de{color:#5a6377;font-size:16px;margin-top:8px}
+.oferta .por{font-size:38px;line-height:1.1;font-weight:900;color:#2f7000;letter-spacing:-.02em}
+.oferta .por small{font-size:16px;letter-spacing:0}
+.oferta .off{display:inline-block;color:#14180f;background:#a6f01c;font-weight:900;font-size:15px;padding:2px 8px;border-radius:5px;margin-left:6px}
+.oferta .info{font-size:15px;color:#404a60;margin-top:4px}
+ul{list-style:none;padding:0}li{margin:14px 0}li b{display:block;font-size:20px;color:#a6f01c}
+footer{padding-top:36px;font-size:14px;color:#a9b39c}footer p+p{margin-top:8px}
+#fixo{position:fixed;left:0;right:0;bottom:0;background:#0a0c08;border-top:1px solid #2f3a22;padding:12px 20px}
+#fixo a{max-width:440px;margin:0 auto;padding:15px 12px}
+#cookies{position:fixed;z-index:2;left:0;right:0;bottom:0;background:#fff;color:#1b2233;padding:16px 20px;font-size:15px}
+#cookies div{display:flex;gap:10px;margin-top:10px}
+#cookies button{flex:1;min-height:44px;font:inherit;font-weight:700;border:2px solid #2c5200;border-radius:8px;background:#fff;color:#2c5200}
+@media (max-height:720px){.foto img{height:165px}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="foto"><p class="marca">Loucos por Cafeína</p><img src="hero.jpg" width="1280" height="960" alt="Cachorro caramelo de olhos arregalados num carrinho cheio de latas"></div>
+<main>
+  <h1>Para de pagar <em>caro</em> pra ficar acordado!</h1>
+  <p class="sub">Energético, café e pré-treino em promoção. Eu garimpo, você só escolhe.</p>
+  <a class="botao" data-canal href="#">VER OFERTAS NO WHATSAPP</a>
+  <p class="nota">Grátis. Toca em <b>Seguir</b> e no <b>sininho 🔔</b><br>Sem ele, o aviso não chega.</p>
+  <p id="erro" role="alert" hidden>O canal ainda não está aberto. Volte em breve.</p>
+  <section id="ofertas" hidden>
+    <h2>Olha o tipo de achado que cai no canal</h2>
+    <div id="lista"></div>
+    <p class="nota" id="data"></p>
+  </section>
+  <h2>Promoção boa acaba antes do seu café esfriar</h2>
+  <ul>
+    <li><b>Ativa o sininho 🔔</b>O WhatsApp deixa o aviso do canal desligado. Toca no sininho e fica sabendo quando eu postar.</li>
+    <li><b>Só coisa de beber e comer</b>Energético, café e pré-treino. Nada de produto aleatório pra encher o canal.</li>
+    <li><b>Conta feita</b>Quando é fardo ou kit, eu te digo quanto sai cada lata.</li>
+  </ul>
+  <h2>Vai deixar o colega de academia pagar menos que você?</h2>
+  <a class="botao" data-canal href="#">ENTRAR NO CANAL GRÁTIS</a>
+</main>
+<footer>
+  <p>O canal tem links de afiliado da Shopee: posso ganhar comissão quando você compra por eles. Preços e estoque são das lojas e podem mudar. Imagem do topo criada com IA. Este canal não é das marcas citadas.</p>
+  <p>Cafeína tem limite: siga a dose do rótulo. Energético e pré-treino não são indicados para crianças, gestantes, lactantes e pessoas sensíveis à cafeína.</p>
+  <p id="avisocookies" hidden>Se você aceitar os cookies, o Google Analytics e o Pixel da Meta (Facebook e Instagram) contam visitas e cliques para eu saber de onde as pessoas vêm e medir meus anúncios.</p>
+</footer>
+<div id="fixo"><a class="botao" data-canal href="#">ENTRAR NO CANAL GRÁTIS</a></div>
+<div id="cookies" hidden>
+  Posso usar cookies do Google e da Meta para medir visitas, cliques e anúncios?
+  <div><button id="nao">Não</button><button id="sim">Sim</button></div>
+</div>
+<script>
+// ====== PREENCHA AQUI ======
+const CONFIG = {
+  canal: "https://whatsapp.com/channel/0029VbF3eCQCHDykZJMrK82P",
+  analytics: "",  // Google Analytics: preencher com o código G-... próprio deste canal
+  pixel: ""       // Pixel da Meta: preencher com o número próprio deste canal
+};
+// Exemplos de achados: só preço REAL, visto na loja na data abaixo. Ficam fixos na página.
+const OFERTAS = {
+  conferido: "2026-12-28",
+  itens: [
+    // Só Shopee, só de beber e comer. "de" é opcional.
+    {nome:"Monster Energy 473ml, kit com 6 latas", de:76.99, por:68.39, loja:"Shopee, loja oficial", nota:"★ 4,8 · +mil vendidos", foto:"monster-kit6.jpg"},
+    {nome:"Pré-treino Evolution Soldiers 300g", de:79.90, por:44.90, loja:"Shopee", nota:"★ 4,9 · +50 mil vendidos", foto:"evolution-300g.jpg"},
+    {nome:"Baly 2 litros, kit com 6 garrafas", por:99.99, loja:"Shopee", nota:"★ 4,8 · 40 vendidos", foto:"baly-2l.jpg"},
+    {nome:"Pré-treino Nuclear Rush 100g", de:75.90, por:35.00, loja:"Shopee", nota:"★ 4,8 · 820 vendidos", foto:"nuclear-rush.jpg"}
+  ]
+};
+// ===========================
+const $ = id => document.getElementById(id);
+const pedida = (new URLSearchParams(location.search).get("o") || "").toLowerCase();
+const origem = ["bio","story","reel","direct","anuncio","tiktok"].includes(pedida) ? pedida : "outros";
+let pixelLigado = false, analyticsLigado = false;
+
+function contar(nome){
+  if (analyticsLigado) gtag("event", nome + "_" + origem, {origem: origem});
+}
+function ligarAnalytics(){
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  gtag("js", new Date());
+  gtag("config", CONFIG.analytics, {campaign_source: origem, campaign_medium: "link"});
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtag/js?id=" + CONFIG.analytics;
+  document.head.appendChild(s);
+  analyticsLigado = true;
+  contar("visita");
+}
+document.querySelectorAll("[data-canal]").forEach(b => {
+  if (CONFIG.canal) b.href = CONFIG.canal;
+  b.addEventListener("click", e => {
+    if (!CONFIG.canal){ e.preventDefault(); $("erro").hidden = false; $("erro").scrollIntoView({block:"center"}); return; }
+    contar("clique");
+    if (pixelLigado) fbq("track", "Lead", {content_name: origem});
+  });
+});
+
+const dia = new Date(OFERTAS.conferido + "T00:00:00");
+if (OFERTAS.itens.length){
+  const real = v => v.toLocaleString("pt-BR", {style:"currency", currency:"BRL"});
+  const por = (tag, classe, texto, pai) => { const e = document.createElement(tag); e.className = classe; e.textContent = texto; pai.append(e); return e; };
+  for (const o of OFERTAS.itens){
+    const c = por("article", "oferta", "", $("lista"));
+    if (o.foto){ const i = document.createElement("img"); i.src = o.foto; i.alt = o.nome; c.append(i); }
+    por("h3", "", o.nome, c);
+    if (o.de > o.por){ const d = por("p", "de", "", c); por("s", "", real(o.de), d); por("span", "off", "-" + Math.floor((1 - o.por / o.de) * 100 + 1e-9) + "%", d); }
+    const p = por("p", "por", real(o.por), c);
+    if (o.pix) por("small", "", " no Pix", p);
+    por("p", "info", [o.loja, o.nota].filter(Boolean).join(" · "), c);
+  }
+  $("data").textContent = "Exemplos com preços vistos em " + dia.toLocaleDateString("pt-BR") + ". Podem já ter mudado. As ofertas de hoje estão no canal.";
+  $("ofertas").hidden = false;
+}
+
+function ligarPixel(){
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+  fbq("set", "autoConfig", false, CONFIG.pixel); fbq("init", CONFIG.pixel); fbq("track", "PageView"); pixelLigado = true;
+}
+// Dono da página: abrir com ?eu=1 para não contar este navegador; ?eu=0 volta a contar.
+const eu = new URLSearchParams(location.search).get("eu");
+let dono = false;
+try {
+  if (eu === "1") localStorage.setItem("dono", "1");
+  if (eu === "0") localStorage.removeItem("dono");
+  dono = localStorage.getItem("dono") === "1";
+} catch(e){}
+if (eu === "1" || eu === "0"){
+  const aviso = document.createElement("p");
+  aviso.id = "aviso-dono";
+  aviso.style.cssText = "position:fixed;z-index:3;top:0;left:0;right:0;background:#a6f01c;color:#0a0c08;padding:14px 20px;font-weight:700;text-align:center";
+  aviso.textContent = dono ? "Pronto! Seus cliques não contam mais neste navegador." : eu === "0" ? "Este navegador voltou a contar." : "Não deu para salvar neste navegador.";
+  document.body.append(aviso);
+}
+if (CONFIG.analytics || CONFIG.pixel) $("avisocookies").hidden = false;
+function ligarMedicao(){
+  if (CONFIG.analytics) ligarAnalytics();
+  if (CONFIG.pixel) ligarPixel();
+}
+if (!dono && eu !== "1" && (CONFIG.analytics || CONFIG.pixel)){
+  let escolha = null; try { escolha = localStorage.getItem("cookies2") || (localStorage.getItem("cookies") === "nao" ? "nao" : null); } catch(e){}
+  const guardar = v => { try { localStorage.setItem("cookies2", v); } catch(e){} $("cookies").hidden = true; };
+  if (escolha === "sim") ligarMedicao(); else if (!escolha) $("cookies").hidden = false;
+  $("sim").onclick = () => { guardar("sim"); ligarMedicao(); };
+  $("nao").onclick = () => guardar("nao");
+}
+</script>
+</body>
+</html>
