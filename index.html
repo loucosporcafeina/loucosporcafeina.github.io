@@ -88,9 +88,10 @@ const CONFIG = {
 };
 // Exemplos de achados: só preço REAL, visto na loja na data abaixo. Ficam fixos na página.
 const OFERTAS = {
-  conferido: "2026-12-28",
+  conferido: "28 e 29/12/2026",
   itens: [
     // Só Shopee, só de beber e comer. "de" é opcional.
+    {nome:"Nuclear Gel com cafeína, 30 sachês", de:137.38, por:69.90, loja:"Shopee, loja oficial", nota:"R$ 2,33 o sachê · ★ 5,0 · +mil vendidos", foto:"nuclear-gel.jpg"},
     {nome:"Pré-treino Evolution Soldiers 300g", de:79.90, por:44.90, loja:"Shopee", nota:"★ 4,9 · +50 mil vendidos", foto:"evolution-300g.jpg"},
     {nome:"SuperCoffee 3.0 Doce de Leite 220g", por:123.88, pix:true, loja:"Shopee", nota:"★ 4,9 · 282 vendidos", foto:"supercoffee-doce-de-leite.jpg"},
     {nome:"Pré-treino Nuclear Rush 100g", de:75.90, por:35.00, loja:"Shopee", nota:"★ 4,8 · 820 vendidos", foto:"nuclear-rush.jpg"}
@@ -126,7 +127,7 @@ document.querySelectorAll("[data-canal]").forEach(b => {
   });
 });
 
-const dia = new Date(OFERTAS.conferido + "T00:00:00");
+
 if (OFERTAS.itens.length){
   const real = v => v.toLocaleString("pt-BR", {style:"currency", currency:"BRL"});
   const por = (tag, classe, texto, pai) => { const e = document.createElement(tag); e.className = classe; e.textContent = texto; pai.append(e); return e; };
@@ -139,7 +140,7 @@ if (OFERTAS.itens.length){
     if (o.pix) por("small", "", " no Pix", p);
     por("p", "info", [o.loja, o.nota].filter(Boolean).join(" · "), c);
   }
-  $("data").textContent = "Exemplos com preços vistos em " + dia.toLocaleDateString("pt-BR") + ". Podem já ter mudado. As ofertas de hoje estão no canal.";
+  $("data").textContent = "Exemplos com preços vistos em " + OFERTAS.conferido + ". Podem já ter mudado. As ofertas de hoje estão no canal.";
   $("ofertas").hidden = false;
 }
 
